@@ -1,4 +1,4 @@
-# [Day 24]  LG CNS AM Inspire Camp 7기 TIL
+# [Day 25]  LG CNS AM Inspire Camp 7기 TIL
 작성일: 2026.11.30 (월) | 과목: AI 서비스 개발을 위한 백엔드
 
 ## 오늘 학습한 주제
