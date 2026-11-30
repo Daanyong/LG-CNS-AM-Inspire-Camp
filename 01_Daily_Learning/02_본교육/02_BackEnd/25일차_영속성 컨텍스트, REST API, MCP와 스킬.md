@@ -3,17 +3,12 @@
 
 ## 오늘 학습한 주제
 
-- 영속성 컨텍스트 보조 설명 (엔티티 매니저, 생명주기, 1차 캐시, 변경 감지)
-- 컨트롤러와 서비스에서 업데이트 방식이 다른 이유, save 때 쿼리가 두 번 나가는 이유
-- REST API 개념, SSR과 CSR, HTTP 메서드, 무상태
-- `@RestController`, `@RequestBody`, Jackson 변환
-- 생성자 주입과 `@RequiredArgsConstructor`
-- User CRUD REST API 만들기와 Postman 테스트
+- 영속성 컨텍스트
+- REST API 개념
+- 스프링에서 REST API 만들기
+- 실습: User REST API
 - HTTP 상태 코드
-- 사용자 정의 예외와 `@RestControllerAdvice` 전역 예외 처리
-- 경로 변수 매핑 모호성 문제
-- Context7 MCP, Playwright MCP, npm과 npx 차이
-- 스킬 개념과 Karpathy 가이드라인 스킬 적용
+- 전역 예외 처리
 
 ---
 
